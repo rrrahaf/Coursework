@@ -45,7 +45,7 @@ A **Python-based** application developed to enable teachers to manage student re
 ## Repository structure
 
 ```
-Coursework/
+Coursework
 ├── milestone1.py   # Milestone 1
 ├── students.py     # final program
 └── README.md       # this documentation
