@@ -46,8 +46,8 @@ A **Python-based** application developed to enable teachers to manage student re
 
 ```
 Coursework/
-├── milestone1.py   # Milestone 1: first version of the Student class
-├── students.py     # final program: classes, functions, unit tests and demos
+├── milestone1.py   # Milestone 1
+├── students.py     # final program
 └── README.md       # this documentation
 ```
 
